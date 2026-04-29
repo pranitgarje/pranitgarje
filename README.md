@@ -2,7 +2,7 @@
 
 # Hi, I'm Pranit 👋
 
-**Backend & AI Infrastructure Engineer**
+**Backend & Systems Engineer • AI Systems**
 
 I obsess over the systems *underneath* — not what the AI says, but how fast it says it, whether the cache is stale, and if the database can handle 172K requests per second.
 
