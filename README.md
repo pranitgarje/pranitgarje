@@ -1,58 +1,69 @@
 <div align="center">
-  <h1>Hi, I'm Pranit 👋</h1>
-  <h3>Backend & AI Infrastructure Engineer</h3>
-  <p>Building high-performance architectures, scalable backend systems, and core AI infrastructure beyond standard wrappers.</p>
 
-  <a href="https://linkedin.com/in/pranit-garje">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:pranitgarje237@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://pranitgarje.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Portfolio" />
-  </a>
+# Hi, I'm Pranit 👋
+
+**Backend & AI Infrastructure Engineer**
+
+I obsess over the systems *underneath* — not what the AI says, but how fast it says it, whether the cache is stale, and if the database can handle 172K requests per second.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranit-garje)
+[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pranitgarje237@gmail.com)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-black?style=flat&logo=googlechrome&logoColor=white)](https://pranitgarje.github.io/)
+
 </div>
 
 ---
 
-### 🚀 About Me
+### About me
 
-I am a software engineer focused on building unreplaceable, high-throughput backend architectures and core AI infrastructure. I am passionate about moving beyond standard API wrappers to engineer the actual systems that power AI—whether that means solving semantic cache invalidation for RAG pipelines, managing vector data at scale, or building custom in-memory databases.
+I'm a Computer Engineering undergrad at VIIT Pune, building things at the intersection of **high-performance backend systems** and **AI infrastructure**.
 
-- ⚙️ **Currently exploring:** AI infrastructure, distributed systems, and scalable LLM/RAG pipelines.
-- 🛠 **What I build:** Production-grade semantic caching systems, high-performance REST APIs, and custom databases.
-- 💡 **Core Interests:** AI Systems Engineering, Applied AI, High-Performance Backend Architecture, and Infrastructure-as-Code.
+Most of my work lives in the layer that nobody sees — event loops, binary protocols, cache invalidation, vector indexes. I'd rather engineer the foundation than wrap an API and call it a day.
 
----
+Right now I'm deep into:
 
-### 💻 Tech Stack
-
-**AI Engineering & Ecosystems** <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=python&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Vector_Databases-000000?style=for-the-badge&logo=data&logoColor=white" alt="Vector DBs" />
-
-**Backend & Infrastructure** <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-
-**Frameworks & Tools** <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+- **Semantic caching for RAG** — solving mutation-awareness and cross-user data leakage
+- **Systems programming in C++** — custom data structures, TCP servers, memory management from scratch
+- **Agentic AI workflows** — LangGraph pipelines with real safety constraints, not just demos
 
 ---
 
-### 🔥 Featured Engineering
+### A few things I've built
 
-* **[Glia](https://github.com/pranitgarje/glia):** A production-grade semantic cache management library for RAG systems. Built over a RediSearch KNN vector index to solve cross-user data leakage and stale data propagation using dependency-tagged cache storage and targeted invalidation. Zero modifications required for existing developer workflows.
-* **[Aphelo](https://github.com/pranitgarje/aphelo):** A high-performance in-memory database built from scratch in C++. Features an event-driven TCP server using non-blocking I/O multiplexing (`poll()`) and a custom TLV binary protocol. Benchmarked at **172,000 peak RPS**. Shipped with an official Python client SDK via PyPI.
-* **[AI-Powered AWS Infrastructure Agent](https://github.com/pranitgarje/AWS_Automation_Agent):** A natural-language DevOps automation tool utilizing LangGraph agentic workflows to provision and manage AWS cloud resources (EC2, S3, IAM), reducing manual configuration overhead by 90% while enforcing human-in-the-loop validation gates.
+> Full details on the pinned repos below ↓
+
+**[Aphelo](https://github.com/pranitgarje/aphelo)** — An in-memory database built from scratch in C++. Custom hash map, AVL tree, TTL eviction, and a TLV binary protocol over raw TCP sockets. Hits **172K peak RPS**.
+
+**[Glia](https://github.com/pranitgarje/glia)** — A semantic cache management library for RAG systems. Solves stale cache propagation with dependency-tagged storage and targeted invalidation. **83.7ms latency reduction**, 63K+ tokens saved per 1K queries.
+
+**[AWS Infrastructure Agent](https://github.com/pranitgarje/AWS_Automation_Agent)** — Natural-language DevOps automation over LangGraph. Provisions EC2, S3, IAM with human-in-the-loop gates for destructive ops.
+
+---
+
+### Stack
+
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-FF4438?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pranitgarje&show_icons=true&theme=radical&hide_border=true" alt="Pranit's GitHub Stats" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=pranitgarje&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=pranitgarje&theme=tokyonight&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=ff7b25&currStreakLabel=58a6ff" />
+
 </div>
